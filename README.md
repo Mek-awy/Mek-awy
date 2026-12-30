@@ -3,6 +3,8 @@
   <img src="./art/banner-light.svg" width="100%" alt="Mohamed Mekawy, product designer. Jack of all trades, party of none.">
 </picture>
 
+<br>
+
 I design digital products from the first idea to the last screen. Then my small design and dev studio builds them and puts them live.
 
 **Product and UI/UX design.** Web and mobile apps, design systems, prototypes.<br>
