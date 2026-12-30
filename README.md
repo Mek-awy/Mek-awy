@@ -1,31 +1,26 @@
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Mohamed Mekawy — Product Designer" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/banner-dark.svg">
+  <img src="./art/banner-light.svg" width="100%" alt="Mohamed Mekawy, product designer. Jack of all trades, party of none.">
+</picture>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Product_Designer-0F766E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Design_%2B_Dev_Studio-0B3D3A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cairo,_Egypt-5EEAD4?style=for-the-badge&labelColor=5EEAD4&color=5EEAD4" />
-</p>
+I design digital products from the first idea to the last screen. Then my small design and dev studio builds them and puts them live.
 
----
+**Product and UI/UX design.** Web and mobile apps, design systems, prototypes.<br>
+**Development.** Websites, web apps and online stores.<br>
+**Brand identity.** Logos, brand guides, visual systems.<br>
+**SEO and growth.** Search, speed, analytics.
 
-### 👋 Hey, I'm Mekawy
+In my hands: Figma, Illustrator, Photoshop, HTML, CSS, TypeScript, React, Next.js, Tailwind, Git.
 
-I design digital products end to end — from the first idea and UX flows, to polished UI in Figma, to shipping it live with my development team.
-I run a small studio that takes products **from Figma to production**: websites, mobile apps, e-commerce stores and brand identities.
+<br>
 
-> *Jack of all trades, master of none — but oftentimes better than a master of one.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/pick-dark.svg">
+  <img src="./art/pick-light.svg" height="40" alt="Pick a card.">
+</picture>
 
-### ✦ What I do
+<p><a href="https://mekkdo.com"><img src="./art/card-j.svg" width="16.6%" alt="My website, mekkdo.com"></a><a href="https://www.behance.net/MekkDO"><img src="./art/card-behance.svg" width="16.6%" alt="Behance"></a><a href="https://dribbble.com/MekkDO"><img src="./art/card-dribbble.svg" width="16.6%" alt="Dribbble"></a><a href="https://www.linkedin.com/in/mekkdo"><img src="./art/card-linkedin.svg" width="16.6%" alt="LinkedIn"></a><a href="https://www.instagram.com/mekk_do"><img src="./art/card-instagram.svg" width="16.6%" alt="Instagram"></a><a href="https://x.com/mekk_do"><img src="./art/card-x.svg" width="16.6%" alt="X"></a></p>
 
-- 🎨 **Product & UI/UX Design** — web + mobile apps, design systems, prototypes
-- 💻 **Development** — websites, web apps and stores, built and shipped
-- 🧭 **Brand Identity** — logos, brand guides and visual systems
-- 📈 **SEO & Growth** — search visibility, performance and analytics
+The jack is me, and he takes you to my website. The rest is where I post.
 
-### 🧰 Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,ai,ps,html,css,ts,react,nextjs,tailwind,git,github,vercel&theme=dark" />
-</p>
+Got something to make? [mekk@mekkdo.com](mailto:mekk@mekkdo.com)
