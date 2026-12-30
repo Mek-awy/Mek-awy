@@ -1,9 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./art/banner-dark.svg">
   <img src="./art/banner-light.svg" width="100%" alt="Mohamed Mekawy, product designer. Jack of all trades, party of none.">
 </picture>
-
-<br>
+</p>
 
 I design digital products from the first idea to the last screen. Then my small design and dev studio builds them and puts them live.
 
